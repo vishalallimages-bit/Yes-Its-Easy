@@ -1,0 +1,199 @@
+package com.example.yesitseasy.fragments
+
+import android.app.Dialog
+import android.graphics.Typeface
+import android.os.Bundle
+import android.view.LayoutInflater
+import android.view.View
+import android.widget.TableRow
+import android.widget.TextView
+import androidx.appcompat.app.AlertDialog
+import androidx.fragment.app.DialogFragment
+import androidx.lifecycle.lifecycleScope
+import com.example.common.data.AppCommonDatabase
+import com.example.common.data.entities.BillSettlement
+import com.example.common.data.DataRepository
+import com.example.common.data.PdfUtils
+import com.example.yesitseasy.databinding.DialogPaidBillDetailBinding
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.text.SimpleDateFormat
+import java.util.*
+
+class PaidBillDetailDialogFragment : DialogFragment() {
+
+    private lateinit var binding: DialogPaidBillDetailBinding
+    private lateinit var repository: DataRepository
+    private lateinit var bill: BillSettlement
+    private val dateFormat = SimpleDateFormat("dd-MM-yyyy HH:mm", Locale.getDefault())
+    private val sdfDate = SimpleDateFormat("dd-MMM-yyyy", Locale.getDefault())
+    private val sdfShort = SimpleDateFormat("dd-MMM-yy", Locale.getDefault())
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        bill = requireArguments().getSerializable("bill") as BillSettlement
+        val db = AppCommonDatabase.getDatabase(requireContext())
+        repository = DataRepository(
+            bedroomDao = db.bedroomDao(),
+            bookingDao = db.bookingDao(),
+            foodMenuDao = db.foodMenuDao(),
+            orderDao = db.orderDao(),
+            foodCategoryDao = db.foodCategoryDao(),
+            orderItemDao = db.orderItemDao(),
+            billSettlementDao = db.billSettlementDao(),
+            userDao = db.userDao(),
+            organizationDao = db.organizationDao(),
+            hotelDao = db.hotelDao(),
+            roleDao = db.roleDao()
+        )
+    }
+
+    override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
+        binding = DialogPaidBillDetailBinding.inflate(LayoutInflater.from(requireContext()))
+        lifecycleScope.launch {
+            displayBillDetails()
+        }
+        return AlertDialog.Builder(requireContext())
+            .setTitle("Bill Details - ${bill.billNumber ?: bill.id}")
+            .setView(binding.root)
+            .setPositiveButton("Print") { _, _ ->
+                if (bill.billType == "ROOM") {
+                    PdfUtils.generateRoomBillFromPaid(requireContext(), bill)
+                } else {
+                    lifecycleScope.launch {
+                        val orderIds = bill.orderIds.split(",").mapNotNull { it.trim().toLongOrNull() }.filter { it > 0 }
+                        val ordersWithItems = withContext(Dispatchers.IO) {
+                            orderIds.mapNotNull { orderId ->
+                                val order = repository.getOrderWithItems(orderId, bill.organizationId, bill.hotelId)
+                                if (order is DataRepository.Result.Success) order.data else null
+                            }
+                        }
+                        PdfUtils.generateFoodBillFromPaid(requireContext(), bill, ordersWithItems.flatMap { it.items })
+                    }
+                }
+            }
+            .setNegativeButton("Share") { _, _ ->
+                if (bill.billType == "ROOM") {
+                    PdfUtils.generateRoomBillFromPaid(requireContext(), bill, share = true)
+                } else {
+                    lifecycleScope.launch {
+                        val orderIds = bill.orderIds.split(",").mapNotNull { it.trim().toLongOrNull() }.filter { it > 0 }
+                        val ordersWithItems = withContext(Dispatchers.IO) {
+                            orderIds.mapNotNull { orderId ->
+                                val order = repository.getOrderWithItems(orderId, bill.organizationId, bill.hotelId)
+                                if (order is DataRepository.Result.Success) order.data else null
+                            }
+                        }
+                        PdfUtils.generateFoodBillFromPaid(requireContext(), bill, ordersWithItems.flatMap { it.items }, share = true)
+                    }
+                }
+            }
+            .setNeutralButton("Close", null)
+            .create()
+    }
+
+    private suspend fun displayBillDetails() {
+        withContext(Dispatchers.Main) {
+            binding.tvBillNumber.text = "Bill Number: ${bill.billNumber ?: bill.id}"
+            binding.tvGuestName.text = "Guest: ${bill.guestName}"
+            binding.tvRoomName.text = "Room: ${bill.roomName}"
+            binding.tvBillType.text = "Bill Type: ${bill.billType}"
+            binding.tvGeneratedAt.text = "Settled At: ${dateFormat.format(Date(bill.settledAt))}"
+            binding.tvGeneratedBy.text = "Generated By: ${bill.generatedBy ?: "Unknown"}"
+        }
+
+        val hotel = withContext(Dispatchers.IO) {
+            repository.hotelDao.getHotelById(bill.hotelId)
+        }
+
+        withContext(Dispatchers.Main) {
+            binding.tvHotelName.text = "Hotel Name: ${hotel?.name ?: "Hotel"}"
+            binding.tvGstin.text = "GSTIN: ${hotel?.gstNumber ?: "N/A"}"
+            binding.tvAddress.text = "Address: ${hotel?.address ?: "N/A"}"
+            binding.tvHotelCode.text = "Hotel Code: ${hotel?.code ?: "N/A"}"
+        }
+
+        if (bill.billType == "ROOM") {
+            withContext(Dispatchers.Main) {
+                binding.tvHsnCode.text = "HSN Code: 996311"
+                binding.tvItems.text = "Room Charges"
+                binding.llOrderItems.visibility = View.GONE
+                binding.tableBill.visibility = View.GONE // Hide table since billDetails is used
+                binding.tvBillPreview.visibility = View.VISIBLE
+                binding.tvBillPreview.typeface = Typeface.MONOSPACE
+                binding.tvBillPreview.text = bill.billDetails ?: "No bill preview available"
+                binding.tvAuthorizedSignatory.text = "Authorized Signatory"
+                binding.tvSubtotal.text = "Subtotal: ₹%.2f".format(bill.subtotal)
+                binding.tvDiscount.text = "Discount: ₹%.2f".format(bill.discount)
+                binding.tvGrandTotal.text = "Grand Total: ₹%.2f".format(bill.grandTotal)
+            }
+        } else if (bill.billType == "FOOD") {
+            val orderIds = bill.orderIds.split(",").mapNotNull { it.trim().toLongOrNull() }.filter { it > 0 }
+            val ordersWithItems = withContext(Dispatchers.IO) {
+                orderIds.mapNotNull { orderId ->
+                    val order = repository.getOrderWithItems(orderId, bill.organizationId, bill.hotelId)
+                    if (order is DataRepository.Result.Success) order.data else null
+                }
+            }
+
+            withContext(Dispatchers.Main) {
+                binding.tvHsnCode.visibility = View.GONE
+                binding.tvStayPeriod.visibility = View.GONE
+                binding.tvAuthorizedSignatory.text = ""
+                binding.tvItems.text = "Items"
+                binding.llOrderItems.visibility = View.GONE
+                binding.tvBillPreview.visibility = View.GONE
+                binding.tableBill.visibility = View.VISIBLE
+                binding.tableBill.removeAllViews()
+
+                // Table header
+                val headerRow = TableRow(requireContext())
+                listOf("Item", "Qty", "Rate", "Amount").forEach { header ->
+                    val tv = TextView(requireContext()).apply {
+                        text = header
+                        setTypeface(null, android.graphics.Typeface.BOLD)
+                        setPadding(8, 8, 8, 8)
+                        textSize = 14f
+                    }
+                    headerRow.addView(tv)
+                }
+                binding.tableBill.addView(headerRow)
+
+                // Table content
+                ordersWithItems.flatMap { it.items }.forEach { item ->
+                    val row = TableRow(requireContext())
+                    listOf(
+                        item.name,
+                        item.quantity.toString(),
+                        "₹%.2f".format(item.cost),
+                        "₹%.2f".format(item.cost * item.quantity)
+                    ).forEach { value ->
+                        val tv = TextView(requireContext()).apply {
+                            text = value
+                            setPadding(8, 8, 8, 8)
+                            textSize = 14f
+                        }
+                        row.addView(tv)
+                    }
+                    binding.tableBill.addView(row)
+                }
+
+                binding.tvSubtotal.text = "Subtotal: ₹%.2f".format(bill.subtotal)
+                binding.tvDiscount.text = "Discount: ₹%.2f".format(bill.discount)
+                binding.tvGrandTotal.text = "Grand Total: ₹%.2f".format(bill.grandTotal)
+            }
+        }
+    }
+
+    companion object {
+        fun newInstance(bill: BillSettlement): PaidBillDetailDialogFragment {
+            val args = Bundle().apply {
+                putSerializable("bill", bill)
+            }
+            return PaidBillDetailDialogFragment().apply {
+                arguments = args
+            }
+        }
+    }
+}

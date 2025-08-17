@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand Colors -->
+    <color name="primary">#3467D6</color>         <!-- Deep blue, trustworthy -->
+    <color name="onPrimary">#FFFFFF</color>       <!-- Text on primary -->
+    <color name="primaryContainer">#E3EBFA</color>
+    <color name="onPrimaryContainer">#103C75</color>
+
+    <color name="secondary">#F9B400</color>       <!-- Gold/yellow for accent -->
+    <color name="onSecondary">#212121</color>
+    <color name="secondaryContainer">#FFF8E1</color>
+    <color name="onSecondaryContainer">#6B4F00</color>
+
+    <color name="background">#FAFAFA</color>      <!-- App background -->
+    <color name="onBackground">#1A1A1A</color>
+
+    <color name="surface">#FFFFFF</color>
+    <color name="onSurface">#1A1A1A</color>
+
+    <!-- Status/Utility Colors -->
+    <color name="success">#27AE60</color>
+    <color name="onSuccess">#FFFFFF</color>
+    <color name="error">#E74C3C</color>
+    <color name="onError">#FFFFFF</color>
+    <color name="warning">#FFA726</color>
+    <color name="onWarning">#212121</color>
+    <color name="info">#2980B9</color>
+
+    <!-- Order Status Colors -->
+    <color name="order_paid">#219653</color>
+    <color name="order_pending">#F9B400</color>
+    <color name="order_cancelled">#B2BEC3</color>
+
+    <!-- Divider, outline, etc -->
+    <color name="divider">#ECECEC</color>
+    <color name="outline">#D6D6D6</color>
+    <color name="tile_orange">#FF857C</color>
+    <color name="tile_blue">#4C98F9</color>
+    <color name="tile_purple">#8D80F9</color>
+    <color name="tile_yellow">#FFD86A</color>
+    <color name="tile_green">#62DBC8</color>
+    <color name="tile_darkblue">#467FD6</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#222222</color>
+</resources>

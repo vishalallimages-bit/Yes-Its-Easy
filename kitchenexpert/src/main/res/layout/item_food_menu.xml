@@ -1,0 +1,21 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="8dp" android:gravity="center_vertical" android:background="?android:attr/selectableItemBackground">
+    <!--    Separator: |    -->
+    <!--    Item Name    -->
+    <TextView android:id="@+id/item_name" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:textSize="16sp" android:ellipsize="end" android:maxLines="1" android:paddingHorizontal="4dp"/>
+    <!--    Separator: |    -->
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="|" android:textSize="16sp" android:paddingHorizontal="4dp"/>
+    <!--    Cost    -->
+    <TextView android:id="@+id/item_cost" android:layout_width="90dp" android:layout_height="wrap_content" android:textSize="16sp" android:gravity="center" android:paddingHorizontal="4dp"/>
+    <!--    Separator: |    -->
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="|" android:textSize="16sp" android:paddingHorizontal="4dp"/>
+    <!--    Final Price    -->
+    <TextView android:id="@+id/item_final_price" android:layout_width="90dp" android:layout_height="wrap_content" android:textSize="16sp" android:gravity="center" android:paddingHorizontal="4dp"/>
+    <!--    Separator: |    -->
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="|" android:textSize="16sp" android:paddingHorizontal="4dp"/>
+    <!--    Quantity Selector    -->
+    <LinearLayout android:id="@+id/quantity_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center" android:paddingHorizontal="4dp">
+        <Button android:id="@+id/btn_decrement" android:layout_width="32dp" android:layout_height="32dp" android:text="-" android:textSize="14sp" android:padding="0dp" android:backgroundTint="#DDDDDD"/>
+        <TextView android:id="@+id/quantity_text" android:layout_width="40dp" android:layout_height="40dp" android:text="0" android:textSize="14sp" android:gravity="center" android:background="@android:drawable/edit_text" android:layout_marginHorizontal="4dp"/>
+        <Button android:id="@+id/btn_increment" android:layout_width="32dp" android:layout_height="32dp" android:text="+" android:textSize="14sp" android:padding="0dp" android:backgroundTint="#DDDDDD"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bedexpert_room_name_placeholder">Room NAme</string>
+    <string name="bedexpert_guest_name_placeholder">Guest Name</string>
+    <string name="booking_status_badge">Booking Status Badge</string>
+    <string name="bedexpert_checked_in" />
+</resources>

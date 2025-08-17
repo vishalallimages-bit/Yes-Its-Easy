@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Kitchen Expert</string>
+    <string name="add_bedroom">Add Bedroom</string>
+    <string name="stock">Stock</string>
+    <string name="food_menu">Food Menu</string>
+    <string name="bedroom_name_number">Bedroom Name/Number</string>
+    <string name="occupancy">Occupancy</string>
+    <string name="hotel">Hotel</string>
+    <string name="intercom_number">Intercom Number</string>
+    <string name="add_new_bedroom">Add New Bedroom</string>
+    <string name="bedroom_list">Bedroom List</string>
+    <string name="category_name">Category Name</string>
+    <string name="add_food">Add Food</string>
+    <string name="manage_menu">Manage Menu</string>
+    <string name="view_food_menu">Manage Menu</string>
+    <string name="kds">KDS</string>
+    <string name="share_menu">Share Menu</string>
+    <string name="ingredient_name">Ingredient Name</string>
+    <string name="quantity">Quantity</string>
+    <string name="floating_action_button_behavior" />
+    <string name="add_category_or_food_item">Add Category or Food Item</string>
+
+    <string name="close">Close</string>
+    <string name="remove">Remove</string>
+    <string name="remove_items_from_order">Remove Items from Order</string>
+    <string name="remove_items">Remove Items</string>
+    <string name="manage_stock">Manage Stock</string>
+    <string name="manage_rooms">Manage Rooms</string>
+
+    <string name="kitchen_display">Kitchen Display</string>
+    <string name="received">Received</string>
+    <string name="preparing">Preparing</string>
+    <string name="delivered">Delivered</string>
+    <string-array name="unit_options">
+        <item>KG</item>
+        <item>Number</item>
+        <item>Litre</item>
+        <item>Grams</item>
+    </string-array>
+    <string name="stock_management">Manage Stock</string>
+    <string name="review_order">Review Order</string>
+    <string name="place_order">Place Order</string>
+    <string name="add_room_or_table">Add Room or Table</string>
+    <string name="completed_orders">Completed Orders</string>
+    <string name="manage_bedrooms">Manage Bedrooms</string>
+    <string name="enter_quantity">Enter quantity</string>
+    <string name="add_new_table">Add New Table\n</string>
+
+    <!-- res/values/strings.xml -->
+    <string name="total_revenue">Total Revenue: %s</string>
+    <string name="revenue_placeholder">Total Revenue: ₹0.00</string>
+    <string name="current_orders">Current Orders</string>
+    <string name="canceled_orders">Canceled Orders</string>
+    <string name="delivered_orders">Delivered Orders</string>
+    <string name="today_orders">Today\'s Orders</string>
+    <string name="edit_order">Edit Order</string>
+    <string name="add_note">Add Note (Optional)</string>
+    <string name="save">Save</string>
+    <string name="manage_orders">Manage Orders</string>
+    <string name="edit">Edit</string>
+    <string name="cancel">Cancel</string>
+    <string name="share">Share</string>
+    <string name="print">Print</string>
+    <string name="take_order">Take Order</string>
+    <string name="no_orders_pending">No orders pending</string>
+    <string name="guest">Guest:</string>
+</resources>

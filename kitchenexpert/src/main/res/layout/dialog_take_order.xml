@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" android:background="@android:color/white">
+    <TextView android:id="@+id/room_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="20sp" android:textStyle="bold" android:paddingBottom="16dp"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/food_menu_recycler_view" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:paddingBottom="8dp"/>
+    <LinearLayout android:id="@+id/total_amount_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingVertical="8dp">
+        <TextView android:id="@+id/total_item_cost" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Total Item Cost: ₹0.00" android:textSize="16sp" android:paddingVertical="4dp"/>
+        <TextView android:id="@+id/total_gst" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Total GST: ₹0.00" android:textSize="16sp" android:paddingVertical="4dp"/>
+        <TextView android:id="@+id/final_amount" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Final Amount: ₹0.00" android:textSize="16sp" android:textStyle="bold" android:paddingVertical="4dp"/>
+    </LinearLayout>
+    <Button android:id="@+id/btn_proceed_to_summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Proceed to Summary" android:layout_marginTop="16dp"/>
+</LinearLayout>

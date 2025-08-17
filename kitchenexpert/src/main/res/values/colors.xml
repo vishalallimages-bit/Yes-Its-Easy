@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryVariant">#3700B3</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#03DAC5</color>
+    <color name="colorSecondaryVariant">#018786</color>
+    <color name="colorOnSecondary">#000000</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="background">#F5F5F5</color> <!-- Light gray for main background -->
+    <color name="toolbar_background">#3F51B5</color> <!-- Deep blue for toolbar -->
+    <color name="toolbar_title">#FFFFFF</color> <!-- White for title text -->
+    <color name="toolbar_icon">#FFFFFF</color> <!-- White for menu icon -->
+    <color name="fab_background">#FF4081</color> <!-- Pink for FAB -->
+    <color name="fab_icon">#FFFFFF</color> <!-- White for FAB icon -->
+    <color name="text_primary">#212121</color> <!-- Dark gray for primary text -->
+    <color name="text_secondary">#757575</color> <!-- Medium gray for secondary text -->
+    <color name="light_red">#FFF0F0</color>
+    <color name="primary">#1976D2</color>
+    <color name="orange">#FFA500</color>
+    <color name="red">#FF0000</color>
+    <color name="text">#000000</color>
+
+</resources>

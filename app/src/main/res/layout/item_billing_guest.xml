@@ -1,0 +1,72 @@
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="8dp"
+    android:layout_marginBottom="16dp"
+    android:backgroundTint="#FFFFFF">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <TextView
+            android:id="@+id/tvGuestName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guest Name"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:textColor="#232A37"/>
+        <TextView
+            android:id="@+id/tvRoomName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Room: 101"
+            android:textSize="15sp"
+            android:textColor="#666"/>
+        <TextView
+            android:id="@+id/tvStay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stay: 01-07-2025 to 03-07-2025"
+            android:textSize="15sp"
+            android:textColor="#666"/>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:layout_marginTop="8dp">
+            <Button
+                android:id="@+id/btnFoodBill"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Food Bill"
+                android:backgroundTint="#4692F7"
+                android:textColor="@android:color/white"
+                android:textSize="14sp"
+                android:layout_marginEnd="8dp"/>
+            <Button
+                android:id="@+id/btnRoomBill"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Room Bill"
+                android:backgroundTint="#2DB8BF"
+                android:textColor="@android:color/white"
+                android:textSize="14sp"
+                android:layout_marginEnd="8dp"/>
+            <Button
+                android:id="@+id/btnMarkCheckOut"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mark Check Out"
+                android:backgroundTint="#FF6F61"
+                android:textColor="@android:color/white"
+                android:textSize="14sp"
+                android:visibility="gone"/>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

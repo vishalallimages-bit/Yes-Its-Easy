@@ -1,0 +1,72 @@
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/textGuestName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Guest: -"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:paddingTop="4dp" />
+
+        <TextView android:id="@+id/text_order_number"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+        <TextView android:id="@+id/text_room_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="14sp"/>
+        <TextView android:id="@+id/text_items"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textSize="16sp"/>
+        <TextView android:id="@+id/text_note"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="14sp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/button_received"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/received"
+                android:backgroundTint="@android:color/holo_blue_light"/>
+
+            <Button
+                android:id="@+id/button_preparing"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/preparing"
+                android:backgroundTint="@android:color/holo_blue_light"/>
+            <Button
+                android:id="@+id/button_delivered"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/delivered"
+                android:backgroundTint="@android:color/holo_blue_light"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

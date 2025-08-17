@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="36dp"
+    android:background="#f4f0ff"> <!-- Light purple background for vibrancy -->
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#111"
+        android:background="@drawable/bg_welcome_title"
+        android:padding="16dp"
+        android:elevation="8dp"
+        android:layout_marginBottom="40dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnManager"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Management Login"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        app:backgroundTint="#7C3AED"
+        app:cornerRadius="36dp"
+        android:elevation="6dp"
+        android:layout_marginBottom="28dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnStaff"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Staff Login"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        app:backgroundTint="#06D6A0"
+        app:cornerRadius="36dp"
+        android:elevation="6dp"/>
+</LinearLayout>

@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Yes Its Easy</string>
+    <string name="welcome_message">Yes Its Easy</string>
+    <string name="launch_bed_expert">Bed Expert</string>
+    <string name="launch_kitchen_expert">Kitchen Expert</string>
+    <string name="launch_bed_expert_module"/>
+    <string name="launch_kitchen_expert_module"/>
+    <string name="create_new_user">Create New User</string>
+    <string name="full_name">Full Name</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="create_user">Create User</string>
+    <string name="welcome_manager">Welcome Manager</string>
+    <string name="booking_chart">Booking Chart</string>
+
+    <string name="kds">KDS</string>
+    <string name="billing">Billing</string>
+    <string name="housekeeping">Housekeeping</string>
+    <string name="staff">Staff</string>
+    <string name="guest_name">Guest Name</string>
+    <string name="select_food_orders_for_billing">Select Food Orders for Billing</string>
+    <string name="select_all">Select All</string>
+    <string name="subtotal">Subtotal:</string>
+    <string name="discount">Discount:</string>
+    <string name="grand_total">Grand Total:</string>
+    <string name="print_share">Print/Share</string>
+    <string name="mark_as_paid">Mark as Paid</string>
+    <string name="create_manager">Create Manager</string>
+    <string name="create_manager_account">Create Manager Account</string>
+    <string name="name_of_hotel_resort">Name of Hotel/Resort</string>
+    <string name="gst_number">GST Number</string>
+    <string name="address">Address</string>
+    <string name="items">Items:</string>
+    <string name="print">Print</string>
+    <string name="share">Share</string>
+    <string name="food_room">FOOD / ROOM</string>
+    <string name="settled_at">Settled at:</string>
+    <string name="_0_00">₹0.00</string>
+    <string name="room_guest">Room - Guest</string>
+
+    <string name="manage_orders">Manage Orders</string>
+
+
+
+
+    <string name="room_bill_already_paid">Bill has been Marked Paid, You Can Find It In View Paid Bills</string>
+    <string name="no_pending_food_bills">No Pending Bills, Check View Paid Bills</string>
+    <string name="edit_permissions_for">Edit Permissions for:</string>
+    <string name="take_order">Take Order</string>
+    <string name="staff_dashboard">Staff Dashboard</string>
+    <string name="view_kds">View KDS</string>
+    <string name="assign_permissions_to_user">Assign Permissions to User</string>
+    <string name="permissions">Permissions</string>
+    <string name="view_all_users">View All Users</string>
+</resources>

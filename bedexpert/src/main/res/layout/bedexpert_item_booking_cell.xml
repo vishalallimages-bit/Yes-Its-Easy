@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cellLayout"
+    android:layout_width="80dp"
+    android:layout_height="56dp"
+    android:layout_margin="4dp"
+    android:background="@drawable/booking_cell_bg"
+    android:foreground="?attr/selectableItemBackground">
+
+    <!-- Colored status background (handled in adapter) -->
+    <View
+        android:id="@+id/colorView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent" />
+
+    <!-- Guest Name or "Available" -->
+    <TextView
+        android:id="@+id/txtGuestName"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#222"
+        android:gravity="center"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:background="@android:color/transparent"
+        android:padding="4dp" />
+
+    <!-- Optional: Status Badge in corner -->
+    <ImageView
+        android:id="@+id/imgStatusBadge"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="4dp"
+        android:visibility="gone"
+        android:contentDescription="@string/booking_status_badge"/>
+</FrameLayout>

@@ -1,0 +1,45 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_org_settings"
+        android:title="Organization Settings"
+        android:icon="@drawable/ic_org_settings"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_admin"
+        android:title="Admin"
+        android:icon="@drawable/ic_admin"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_add_hotel"
+        android:title="Add New Hotel"
+        android:icon="@drawable/ic_add_hotel"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_hotel_settings"
+        android:title="Hotel Settings"
+        android:icon="@drawable/ic_settings"/>
+
+    <item
+        android:id="@+id/menu_manage_roles"
+        android:icon="@drawable/ic_roles"
+        android:title="Manage Roles"/>
+
+    <item
+        android:id="@+id/menu_create_user"
+        android:title="Manage User"
+        android:icon="@drawable/ic_person_add"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_manage_permissions"
+        android:title="Manage Permissions"
+        android:icon="@drawable/ic_permission"
+        app:showAsAction="never" />
+
+
+</menu>

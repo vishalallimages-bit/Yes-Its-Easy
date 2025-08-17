@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Common</string>
+    <string name="bedroom_name_number" />
+    <string name="add_new_bedroom" />
+    <string name="name_of_hotel_resort">Name of Hotel/Resort</string>
+    <string name="gst_number">GST Number</string>
+    <string name="address">Address</string>
+</resources>

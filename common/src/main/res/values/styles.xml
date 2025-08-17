@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App Theme -->
+    <style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/onPrimary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/onSecondary</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+
+    <!-- Card Style -->
+    <style name="CardViewStyle">
+        <item name="cardCornerRadius">18dp</item>
+        <item name="cardElevation">6dp</item>
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="android:layout_margin">8dp</item>
+    </style>
+
+    <!-- Headline Text -->
+    <style name="HeadlineText">
+        <item name="android:textColor">@color/onBackground</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <!-- Subhead Text -->
+    <style name="SubheadText">
+        <item name="android:textColor">@color/onSurface</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <!-- Body Text -->
+    <style name="BodyText">
+        <item name="android:textColor">@color/onSurface</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <!-- Caption -->
+    <style name="CaptionText">
+        <item name="android:textColor">@color/divider</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- Primary Button -->
+    <style name="PrimaryButton" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/onPrimary</item>
+
+        <item name="android:elevation">4dp</item>
+        <item name="android:paddingHorizontal">24dp</item>
+        <item name="android:paddingVertical">12dp</item>
+    </style>
+
+    <!-- Outlined Button (for secondary actions) -->
+    <style name="OutlinedButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/primary</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:backgroundTint">@color/white</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:paddingHorizontal">20dp</item>
+        <item name="android:paddingVertical">10dp</item>
+    </style>
+
+    <style name="MyButtonShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- Chip style (for status labels, filters, etc.) -->
+    <style name="StatusChip">
+        <item name="android:background">@color/order_pending</item>
+        <item name="android:textColor">@color/onWarning</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+        <item name="android:paddingTop">2dp</item>
+        <item name="android:paddingBottom">2dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginEnd">8dp</item>
+        <item name="android:layout_marginBottom">2dp</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:layout_marginStart">0dp</item>
+    </style>
+</resources>

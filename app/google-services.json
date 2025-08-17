@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "443514646281",
+    "project_id": "yes-its-easy",
+    "storage_bucket": "yes-its-easy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:443514646281:android:48cc53c4659c9e1c31edd8",
+        "android_client_info": {
+          "package_name": "com.example.yesitseasy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIYNJYcxlwF_JbAd48OuMaqPlixCeUDe8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

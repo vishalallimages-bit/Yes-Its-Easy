@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bedexpert_green">#4CAF50</color>
+    <color name="bedexpert_yellow">#FFC107</color>
+    <color name="bedexpert_red">#F44336</color>
+    <color name="bedexpert_white">#FFFFFF</color>
+    <color name="bedexpert_light_blue">#B3E5FC</color>    <!-- Today’s column -->
+    <color name="bedexpert_light_purple">#D1C4E9</color>  <!-- Fridays -->
+    <color name="bedexpert_light_orange">#FFCCBC</color>
+    <color name="bedexpert_light_green">#C8E6C9</color>   <!-- Keeping for consistency, but not used -->
+    <color name="bedexpert_very_light_grey">#F5F5F5</color> <!-- Very light grey for today, Fridays, Saturdays -->
+    />
+</resources>

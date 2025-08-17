@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="bedexpert_btnMenu" type="id"/>
+    <item name="bedexpert_recyclerDays" type="id"/>
+    <item name="bedexpert_recyclerRooms" type="id"/>
+    <item name="bedexpert_recyclerBookingGrid" type="id"/>
+    <item name="bedexpert_action_edit_room" type="id"/>
+    <item name="bedexpert_action_delete_room" type="id"/>
+    <item name="bedexpert_imgOptions" type="id"/>
+    <item name="bedexpert_cellLayout" type="id"/>
+    <item name="bedexpert_txtGuestName" type="id"/>
+    <item name="bedexpert_spinnerMonthYear" type="id" />
+    <item name="bedexpert_recyclerRoomRows" type="id" />
+    <item name="bedexpert_currentMonthYear" type="id" />
+    <item name="bedexpert_txtHotelName" type="id" />
+    <item name="bedexpert_etRoomName" type="id" />
+    <item name="bedexpert_spinnerHotel" type="id" />
+    <item name="bedexpert_etNewHotel" type="id" />
+
+</resources>

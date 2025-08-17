@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/bedroom_list" android:textSize="16sp" android:padding="8dp" android:visibility="visible"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/bedroom_list_recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="200dp" android:background="#F5F5F5" android:layout_marginBottom="8dp"/>
+    <Button android:id="@+id/btn_add_new_bedroom" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/add_new_bedroom"/>
+</LinearLayout>

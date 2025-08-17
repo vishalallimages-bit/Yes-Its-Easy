@@ -1,0 +1,102 @@
+[versions]
+android-gradle-plugin = "8.12.0"
+fragment-ktx = "1.6.2"
+gson-version = "2.10.1"
+koin-android = "3.5.0"
+kotlin = "2.0.20"
+ksp = "2.0.20-1.0.24"
+androidx-core-ktx = "1.13.1"
+androidx-appcompat = "1.7.0"
+androidx-constraintlayout = "2.1.4"
+androidx-activity = "1.9.2"
+androidx-lifecycle-livedata-ktx = "2.8.6"
+androidx-fragment = "1.8.4"
+androidx-room = "2.6.1"
+androidx-databinding = "8.5.2"
+navigation-fragment-ktx = "2.9.0"
+androidx-recyclerview = "1.3.2"
+androidx-cardview = "1.0.0"
+androidx-paging = "3.3.2"
+androidx-work = "2.9.1"
+androidx-annotation = "1.9.1"
+navigation-ktx = "2.8.3"
+support-annotations = "28.0.0"
+material = "1.12.0"
+kotlinx-coroutines = "1.8.1"
+androidx-junit = "1.2.1"
+androidx-espresso = "3.6.1"
+gson = "2.11.0"
+poi-ooxml = "5.2.5"
+junit = "4.13.2"
+androidx-lifecycle = "2.8.6"
+androidx-navigation = "2.8.2"
+room-common-jvm = "2.7.1"
+hilt-android = "2.48"
+navigation-safe-args = "2.8.2"
+lifecycle-livedata = "2.8.6"
+itext7-core = "8.0.5"
+itextpdf = "8.0.5"
+itext7-core-version = "9.2.0"
+itext7-io = "7.2.5"
+firebase-auth = "22.3.0"
+firebase-firestore = "24.10.0"
+
+[libraries]
+androidx-fragment-ktx-v162 = { module = "androidx.fragment:fragment-ktx", version.ref = "fragment-ktx" }
+androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref = "androidx-room" }
+gson-v2101 = { module = "com.google.code.gson:gson", version.ref = "gson-version" }
+junit-junit = { module = "junit:junit", version.ref = "junit" }
+androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "androidx-core-ktx" }
+androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "androidx-appcompat" }
+androidx-constraintlayout = { module = "androidx.constraintlayout:constraintlayout", version.ref = "androidx-constraintlayout" }
+androidx-activity-ktx = { module = "androidx.activity:activity-ktx", version.ref = "androidx-activity" }
+androidx-activity = { module = "androidx.activity:activity", version.ref = "androidx-activity" }
+androidx-navigation-ktx = { module = "androidx.navigation:navigation-ktx", version.ref = "navigation-ktx" }
+koin-android = { module = "io.insert-koin:koin-android", version.ref = "koin-android" }
+material = { module = "com.google.android.material:material", version.ref = "material" }
+androidx-lifecycle-livedata-ktx = { module = "androidx.lifecycle:lifecycle-livedata-ktx", version.ref = "androidx-lifecycle-livedata-ktx" }
+androidx-lifecycle-viewmodel-ktx = { module = "androidx.lifecycle:lifecycle-viewmodel-ktx", version.ref = "androidx-lifecycle" }
+androidx-lifecycle-viewmodel-savedstate = { module = "androidx.lifecycle:lifecycle-viewmodel-savedstate", version.ref = "androidx-lifecycle" }
+androidx-lifecycle-runtime-ktx = { module = "androidx.lifecycle:lifecycle-runtime-ktx", version.ref = "androidx-lifecycle" }
+androidx-fragment-ktx = { module = "androidx.fragment:fragment-ktx", version.ref = "androidx-fragment" }
+androidx-navigation-fragment-ktx = { module = "androidx.navigation:navigation-fragment-ktx", version.ref = "navigation-fragment-ktx" }
+androidx-navigation-ui-ktx = { module = "androidx.navigation:navigation-ui-ktx", version.ref = "navigation-fragment-ktx" }
+androidx-recyclerview = { module = "androidx.recyclerview:recyclerview", version.ref = "androidx-recyclerview" }
+androidx-cardview = { module = "androidx.cardview:cardview", version.ref = "androidx-cardview" }
+androidx-paging-runtime-ktx = { module = "androidx.paging:paging-runtime-ktx", version.ref = "androidx-paging" }
+androidx-work-runtime-ktx = { module = "androidx.work:work-runtime-ktx", version.ref = "androidx-work" }
+androidx-annotation = { module = "androidx.annotation:annotation", version.ref = "androidx-annotation" }
+support-annotations = { module = "com.android.support:support-annotations", version.ref = "support-annotations" }
+androidx-room-common = { module = "androidx.room:room-common", version.ref = "androidx-room" }
+androidx-room-runtime = { module = "androidx.room:room-runtime", version.ref = "androidx-room" }
+androidx-room-ktx = { module = "androidx.room:room-ktx", version.ref = "androidx-room" }
+androidx-room-paging = { module = "androidx.room:room-paging", version.ref = "androidx-room" }
+androidx-databinding-runtime = { module = "androidx.databinding:databinding-runtime", version.ref = "androidx-databinding" }
+androidx-databinding-common = { module = "androidx.databinding:databinding-common", version.ref = "androidx-databinding" }
+androidx-databinding-adapters = { module = "androidx.databinding:databinding-adapters", version.ref = "androidx-databinding" }
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlinx-coroutines" }
+junit = { module = "junit:junit", version.ref = "junit" }
+androidx-junit = { module = "androidx.test.ext:junit", version.ref = "androidx-junit" }
+androidx-espresso-core = { module = "androidx.test.espresso:espresso-core", version.ref = "androidx-espresso" }
+gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
+poi = { module = "org.apache.poi:poi", version.ref = "poi-ooxml" }
+poi-ooxml = { module = "org.apache.poi:poi-ooxml", version.ref = "poi-ooxml" }
+kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "kotlin" }
+androidx-lifecycle-livedata = { group = "androidx.lifecycle", name = "lifecycle-livedata-ktx", version.ref = "androidx-lifecycle" }
+androidx-navigation-ui = { group = "androidx.navigation", name = "navigation-ui-ktx", version.ref = "androidx-navigation" }
+androidx-room-common-jvm = { group = "androidx.room", name = "room-common-jvm", version.ref = "room-common-jvm" }
+hilt-android = { group = "com.google.dagger", name = "hilt-android", version.ref = "hilt-android" }
+lifecycle-livedata = { group = "androidx.lifecycle", name = "lifecycle-livedata", version.ref = "lifecycle-livedata" }
+itextpdf = { module = "com.itextpdf:itextpdf", version = "5.5.13.3" }
+firebase-auth = { module = "com.google.firebase:firebase-auth", version.ref = "firebase-auth" }
+firebase-firestore-ktx = { module = "com.google.firebase:firebase-firestore-ktx", version.ref = "firebase-firestore" }
+
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "android-gradle-plugin" }
+android-library = { id = "com.android.library", version.ref = "android-gradle-plugin" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+navigation-safe-args = { id = "androidx.navigation.safeargs.kotlin", version.ref = "navigation-safe-args" }
+hilt-android = { id = "com.google.dagger.hilt.android", version.ref = "hilt-android" }
+google-services = { id = "com.google.gms.google-services", version = "4.4.1" }

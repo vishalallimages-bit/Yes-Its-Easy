@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" android:background="@android:color/white">
+    <TextView android:id="@+id/kot_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="KOT Preview" android:textSize="20sp" android:textStyle="bold" android:paddingBottom="16dp"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <TextView android:id="@+id/kot_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="14sp" android:fontFamily="monospace" android:padding="8dp" android:background="#F5F5F5"/>
+    </ScrollView>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="16dp">
+        <Button android:id="@+id/btn_print_kot" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Print KOT" android:layout_marginEnd="4dp"/>
+        <Button android:id="@+id/btn_share_kot" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Share" android:layout_marginEnd="4dp"/>
+        <Button android:id="@+id/btn_close_kot" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Close"/>
+    </LinearLayout>
+</LinearLayout>

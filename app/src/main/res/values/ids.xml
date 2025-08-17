@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnBedExpert" type="id" />
+    <item name="btnKitchenExpert" type="id" />
+    <item name="btnFutureModule" type="id" />
+    <item name="btnEasyAccount" type="id" />
+    <item name="fragment_container" type="id" />
+    <item name="tvWelcome" type="id" />
+    <item name="tvGuestName" type="id" />
+    <item name="tvRoomName" type="id" />
+    <item name="tvStay" type="id" />
+    <item name="btnFoodBill" type="id" />
+    <item name="btnRoomBill" type="id" />
+    <item name="tvOrderNumber" type="id" />
+    <item name="tvOrderDate" type="id" />
+    <item name="llOrderItems" type="id" />
+    <item name="tvOrderTotal" type="id" />
+    <item name="editHotelName" type="id" />
+    <item name="editAddress" type="id" />
+    <item name="menu_hotel_settings" type="id" />
+    <item name="btnSaveHotel" type="id" />
+    <item name="menu_manage_roles" type="id" />
+    <item name="spinnerRole" type="id" />
+    <item name="spinnerHotel" type="id" />
+    <item name="btnCreateUser" type="id" />
+    <item name="btnViewUsers" type="id" />
+    <item name="tvDate" type="id" />
+    <item name="tvBillNumber" type="id" />
+    <item name="tvRoomGuest" type="id" />
+    <item name="tvAmount" type="id" />
+    <item name="btnMarkCheckOut" type="id" />
+</resources>

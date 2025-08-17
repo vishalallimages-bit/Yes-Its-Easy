@@ -1,0 +1,99 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ✅ Needed for Firestore/Network -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+
+    <!-- already present -->
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false"/>
+
+    <application
+        android:name=".MyApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.YesItsEasy">
+
+        <!-- LAUNCHER activity -->
+        <activity
+            android:name="com.example.yesitseasy.activities.LandingActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Staff Login -->
+        <activity
+            android:name="com.example.yesitseasy.activities.StaffLoginActivity"
+            android:exported="true"/>
+
+        <!-- Manager/Owner Login -->
+        <activity
+            android:name="com.example.yesitseasy.activities.LoginActivity"
+            android:exported="true"/>
+
+        <activity
+            android:name="com.example.yesitseasy.activities.ManagerDashboardActivity"
+            android:exported="true"/>
+
+        <activity
+            android:name="com.example.yesitseasy.activities.CreateUserActivity"
+            android:exported="true"/>
+
+        <activity
+            android:name="com.example.yesitseasy.activities.ManagerSignupActivity"
+            android:exported="true"/>
+
+        <activity
+            android:name="com.example.yesitseasy.activities.PaidBillsActivity"
+            android:exported="true"/>
+
+        <activity
+            android:name="com.example.yesitseasy.activities.BillingActivity"
+            android:exported="true"/>
+
+        <activity android:name=".activities.ForgotPasswordActivity"/>
+        <activity android:name=".activities.AdminProfileActivity"/>
+
+        <!-- Other modules -->
+        <activity
+            android:name="com.example.bedexpert.ui.views.bedexpert_MainActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+
+        <activity
+            android:name="com.example.kitchenexpert.MainActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.example.common.data.BedroomManagementActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name="com.example.yesitseasy.activities.ManageRolesActivity"
+            android:exported="true"/>
+
+        <activity
+            android:name="com.example.yesitseasy.activities.StaffDashboardActivity"
+            android:exported="true"/>
+
+        <!-- FileProvider -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_provider_paths"/>
+        </provider>
+
+    </application>
+</manifest>
